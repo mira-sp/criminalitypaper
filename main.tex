@@ -1,0 +1,105 @@
+\documentclass[12pt,a4paper,oneside]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{csquotes}
+\usepackage{newtxtext,newtxmath}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[a4paper,left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  sorting=nyt,
+  maxcitenames=2,
+  maxbibnames=99,
+  giveninits=false,
+  uniquename=false,
+  uniquelist=false
+]{biblatex}
+\addbibresource{Literaturdatenbank zur Kaviar-Einzelfallstudie.bib}
+\renewcommand*{\postnotedelim}{\addcolon\space}
+\DeclareFieldFormat{postnote}{#1}
+\DeclareFieldFormat{multipostnote}{#1}
+
+\usepackage{microtype}
+\usepackage[hang]{footmisc}
+\setlength{\footnotemargin}{1em}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+  \begin{center}
+    {\large Universität zu Köln}\\[0.2cm]
+    {\large Philosophische Fakultät}\\[0.2cm]
+    {\large Institut für Ethnologie}\\[0.2cm]
+    \vspace{1.5cm}
+    {\normalsize Seminar: [Seminartitel]}\\[0.2cm]
+    {\normalsize Dozent:in: [Name]}\\[0.2cm]
+    {\normalsize [Semester]}\\
+    \vspace{2cm}
+    {\LARGE\bfseries Von rechtlicher Variabilität zur produktiven Legalität\par}
+    \vspace{0.5cm}
+    {\Large Die Wäsche von Naturressourcen in globalen Lieferketten\par}
+    \vfill
+    \begin{tabular}{@{}lp{10cm}@{}}
+      Vorgelegt von: & Mira Speier\\
+      Matrikelnummer: & 7423203\\
+      Studiengang: & Ethnologie \& Informationsverarbeitung\\
+      Fachsemester: & [Fachsemester]\\
+      E-Mail: & \nolinkurl{pspeier2@smail.uni-koeln.de}\\
+      Abgabedatum: & [Abgabedatum]\\
+    \end{tabular}
+  \end{center}
+\end{titlepage}
+
+\pagenumbering{Roman}
+\hypersetup{pageanchor=true}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+
+\section{Einleitung}
+
+\section{Begriffe und analytischer Rahmen}
+\subsection{Rechtliche Variabilität bei Pinheiro-Machado}
+\subsection{Wäsche und materiell-dokumentarische Eingriffe}
+\subsection{Analytische Prüfkriterien}
+
+\section{Fallabgrenzung, Material und Vorgehen}
+\subsection{Abgrenzung der untersuchten Warenkette}
+\subsection{Quellenauswahl und Auswertung}
+
+\section{Analyse der untersuchten Warenkette}
+\subsection{Kettenstationen und Statuszuschreibungen}
+\subsection{Materielle Eingriffe}
+\subsection{Dokumentarische Eingriffe}
+\subsection{Zusammenspiel und Grenzen der Statusbehauptung}
+
+\section{Diskussion: Reichweite der konzeptionellen Präzisierung}
+\subsection{Erklärungskraft und möglicher Zusatznutzen}
+\subsection{Gegenbefunde und Grenzen}
+
+\section{Fazit}
+
+\clearpage
+\nocite{*}
+\begin{singlespace}
+  \printbibliography[heading=bibintoc,title={Literaturverzeichnis}]
+\end{singlespace}
+
+\clearpage
+\section*{Eigenständigkeitserklärung}
+
+[Offiziellen Wortlaut der Hochschule einsetzen.]
+
+\vspace{2cm}
+\noindent Köln, den [Datum] \hfill Mira Speier
+
+\end{document}
