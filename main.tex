@@ -3,28 +3,39 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[ngerman]{babel}
-\usepackage{csquotes}
+\usepackage[babel,german=quotes]{csquotes}
 \usepackage{newtxtext,newtxmath}
 \usepackage{graphicx}
 \usepackage{float}
 \usepackage[a4paper,left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
 \usepackage{setspace}
-\onehalfspacing
+\onehalfspacing{}
 
 \usepackage[
   backend=biber,
-  style=authoryear,
+  style=authoryear-comp,
   sorting=nyt,
+  dashed=false,
   maxcitenames=2,
   maxbibnames=99,
-  giveninits=false,
-  uniquename=false,
+  giveninits=true,
+  uniquename=init,
   uniquelist=false
 ]{biblatex}
 \addbibresource{Literaturdatenbank zur Kaviar-Einzelfallstudie.bib}
+
+% Citation: "Müller 2016: 72" (ethnology style, no "S.")
 \renewcommand*{\postnotedelim}{\addcolon\space}
 \DeclareFieldFormat{postnote}{#1}
 \DeclareFieldFormat{multipostnote}{#1}
+
+% Bibliography
+\DeclareNameAlias{sortname}{family-given}   % all authors: Familienname, Vorname
+\renewcommand*{\labelnamepunct}{\space}     % no period after the author
+\DeclareFieldFormat[article,incollection,inproceedings]{title}{#1}  % titles without quotation marks
+\DeclareFieldFormat[book,thesis,incollection]{title}{\mkbibemph{#1}}
+\renewbibmacro{in:}{\ifentrytype{article}{}{\printtext{\bibstring{in}\intitlepunct}}}
+\DefineBibliographyStrings{ngerman}{andothers={et\addabbrvspace al\adddot}}  % "et al." instead of "u.\,a."
 
 \usepackage{microtype}
 \usepackage[hang]{footmisc}
@@ -73,8 +84,14 @@
 \subsection{Analytische Prüfkriterien}
 
 \section{Fallabgrenzung, Material und Vorgehen}
+Die Warenkette, die in dieser Arbeit untersucht wird, umfasst den Herkunftsraum des schwarzen Kaviars aus dem Kaspischen Meer, die Verarbeitung in Russland, Kasachstan und Aserbaidschan und den Transport in den europaischen Zielmarkt \parencite[vgl.][72-73, 77]{vanuhmSiegel2016}, während der Fokus auf der EInbringung des Kaviars in formal organisierte. Diese 
+
 \subsection{Abgrenzung der untersuchten Warenkette}
+Der Fokus dieser Analyse liegt auf der Herkunft, sprich auf wild gefangenen, illegalen Kaviar und nicht auf Störart, wesewengen Zuchtkaviarproduktionsketten nicht mit einebzogen werden. Aquakulturbetriebe  hingegen werden lediglich als Wäscheschnittstellen untersucht \parencite[82]{vanuhmSiegel2016}. Durch die verschieden Mechanismen und Wäschpraktiken wie die Wiederverwendung von CITES-Importgenehmigungen \parencite[80-81]{vanuhmSiegel2016}, gefälschte Dokumente, Etiketten, Deckel und Herstellerangaben \parencite[80]{vanuhmSiegel2016}, sowie durch Aquakulturumdeklaration von Wildkaviar \parencite[81]{vanuhmSiegel2016}, als auch durch die allgemein Vermischung mit legalem Kaviar \parencite[80]{vanuhmSiegel2016}, wird die Einbringung des illegalen Kaviars in den legalen Markt untersucht. Eine der  berichteten Routen des Kaviar wird über Fangdörfer in Russland, Kasachstan, Aserbaidschan entlang des kaspischen Meers zu \enquote{Middleman} und Kurrieren bis über den Transport nach Moskau verfolgt \parencite[75]{vanuhmSiegel2016}, worauf dort der Kaviar den Weg in die EU über Belarus und Polen nimmt \parencite[81]{vanuhmSiegel2016}. Diese Route dient als nicht als gemeinsame Kette sämtlicher analysierten Mechanismen, sondern als exemplarische Darstellung der untersuchten Warenkette. Der Zielmartk stellt hauptsächlich die EU als größter Importer nach Menge und Wert dar \parencite[72]{vanuhmSiegel2016}, wobei Deutschland, Frankreich und Italien als Hauptausläufe der Beschlagnahmung und Hamburg als berichteter Umschlagplatz dokumentiert sind \parencite[77, 79]{vanuhmSiegel2016}. Die Einbringung des wild gefangenen, illegalen Kaviars als legal dargestellte Handelsware wird als zu untersuchendn Übergang von rechtlicher Variabilität zu produktiver Legalität betrachtet. Dabei ist ausdrücklich zu beachten, dass keine lückenlose durchgängige Warenkette auszumachen ist. Die Analyse nutzt speziell die Feldforschung van Uhms 2014 \parencite[72-73]{vanuhmSiegel2016} \parencite[510]{siegelSpapensVanUhm2020} und die Beschlagnahmdaten der EU von 1.585 Fälle in 2001-2010 \parencite[72-73, 77]{vanuhmSiegel2016} als Datenbasis. Der Untersuchungszeitraum ist foglich kein monokultureller und homogenisierter Zeitraum, sondern bildet mit ältere Befunde, wie die Ermittlung „Platina“ 2009 \parencite[80]{vanuhmSiegel2016} und die Regulierung seit 1998, einen Rahmen. Der Fall Kaviar ist somit enger zu konzeptunalisieren als der \endquote[globale Kaviarmarkt] und stellt keinen aktuellen Martkbericht oder heutige Rechtslage dar. Ebenfalls zu bemerkten ist, dass die Datenbasis nur die aufgefunden Teile des Handels abdecken und so Umfang und Zusammensetzung des illegalen Kaviars im Markt nicht vollständig abbilden.
+
+
 \subsection{Quellenauswahl und Auswertung}
+Pinheiro-Machado Artikel wird als primäre Theoriequelle zu Rate gezogen, während van Uhms und Siegels Ethnographie Kontext und empirische Evidenz liefert. Die Analyse der Beschlagnahmdaten der EU von 2001-2010 dient als ergänzende empirische Grundlage. Weitere Literatur wie Ibáñez Alonsos und van Uhms Artikel zu Black-Washing Praktiken dienen als begriffliche Ergänzung, wohingegen Siegels Forschung zu privaten Akteuren und deren Rolle im Kaviar Handel Unternehmenskontext beisteuert. Die Kaviarbefunde dieser Publikationen beruhen alle auf derselben Feldforschung van Uhms im „March and September 2014 in Russia“ \parencite[72-73]{vanuhmSiegel2016} \parencite[510]{siegelSpapensVanUhm2020}. Die Analyse der Quellen erfolgt in einem qualitativen, interpretativen Ansatz, wobei die theoretischen Konzepte von Pinheiro-Machado auf die empirischen Befunde angewendet werden, um die Dynamiken der rechtlichen Variabilität und der produktiven Legalität in der Kaviarkette zu verstehen. 
 
 \section{Analyse der untersuchten Warenkette}
 \subsection{Kettenstationen und Statuszuschreibungen}
