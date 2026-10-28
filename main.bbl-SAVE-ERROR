@@ -60,7 +60,6 @@
       \field{volume}{21}
       \field{year}{2023}
       \field{dateera}{ce}
-      \true{nocite}
       \verb{doi}
       \verb 10.46381/reic.v21i2.837
       \endverb
@@ -102,7 +101,6 @@
       \field{volume}{18}
       \field{year}{2018}
       \field{dateera}{ce}
-      \true{nocite}
       \field{pages}{479\bibrangedash 499}
       \range{pages}{21}
       \verb{doi}
