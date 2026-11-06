@@ -222,56 +222,6 @@
       \verb https://dspace.library.uu.nl/server/api/core/bitstreams/f7b9ab13-58eb-4b34-97b3-81ee60af2bac/content
       \endverb
     \endentry
-    \entry{vanuhm2016book}{book}{}{}
-      \name{author}{1}{}{%
-        {{un=1,uniquepart=given,hash=b9bd27915fe79fea5256b0fc53a2ecd5}{%
-           family={Uhm},
-           familyi={U\bibinitperiod},
-           given={Daan\bibnamedelima P.},
-           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
-           givenun=1,
-           prefix={van},
-           prefixi={v\bibinitperiod},
-           prefixun=0}}%
-      }
-      \list{location}{1}{%
-        {Cham}%
-      }
-      \list{publisher}{1}{%
-        {Springer}%
-      }
-      \strng{namehash}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \strng{fullhash}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \strng{fullhashraw}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \strng{bibnamehash}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \strng{authorbibnamehash}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \strng{authornamehash}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \strng{authorfullhash}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \strng{authorfullhashraw}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{english}
-      \field{number}{15}
-      \field{series}{Studies of Organized Crime}
-      \field{subtitle}{Inside the World of Poachers, Smugglers and Traders}
-      \field{title}{The Illegal Wildlife Trade}
-      \field{year}{2016}
-      \field{dateera}{ce}
-      \true{nocite}
-      \verb{doi}
-      \verb 10.1007/978-3-319-42129-2
-      \endverb
-      \verb{urlraw}
-      \verb https://doi.org/10.1007/978-3-319-42129-2
-      \endverb
-      \verb{url}
-      \verb https://doi.org/10.1007/978-3-319-42129-2
-      \endverb
-    \endentry
   \enddatalist
 \endrefsection
 \endinput
