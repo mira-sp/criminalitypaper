@@ -110,7 +110,6 @@
       \field{volume}{41}
       \field{year}{2012}
       \field{dateera}{ce}
-      \true{nocite}
       \field{pages}{251\bibrangedash 267}
       \range{pages}{17}
       \verb{doi}
@@ -255,7 +254,6 @@
       \field{volume}{24}
       \field{year}{1995}
       \field{dateera}{ce}
-      \true{nocite}
       \field{pages}{95\bibrangedash 117}
       \range{pages}{23}
       \verb{doi}
@@ -339,7 +337,6 @@
       \field{volume}{10}
       \field{year}{2021}
       \field{dateera}{ce}
-      \true{nocite}
       \field{pages}{7\bibrangedash 20}
       \range{pages}{14}
       \verb{doi}
