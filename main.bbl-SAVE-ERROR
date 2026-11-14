@@ -19,23 +19,118 @@
 
 \refsection{0}
   \datalist[entry]{nyt/global//global/global/global}
+    \entry{abrahamVanSchendel2005}{incollection}{}{}
+      \name{author}{2}{}{%
+        {{hash=cfa8a2bfe59cb9e1a1488b2e9f397db3}{%
+           family={Abraham},
+           familyi={A\bibinitperiod},
+           given={Itty},
+           giveni={I\bibinitperiod}}}%
+        {{hash=d7794efc99a95c376f9a7e3ff644a85f}{%
+           family={Schendel},
+           familyi={S\bibinitperiod},
+           given={Willem},
+           giveni={W\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=d7794efc99a95c376f9a7e3ff644a85f}{%
+           family={Schendel},
+           familyi={S\bibinitperiod},
+           given={Willem},
+           giveni={W\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=cfa8a2bfe59cb9e1a1488b2e9f397db3}{%
+           family={Abraham},
+           familyi={A\bibinitperiod},
+           given={Itty},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Bloomington}%
+      }
+      \list{publisher}{1}{%
+        {Indiana University Press}%
+      }
+      \strng{namehash}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{fullhash}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{fullhashraw}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{bibnamehash}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{authorbibnamehash}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{authornamehash}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{authorfullhash}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{authorfullhashraw}{bb953b98500e1b7e88fcde6872ccd504}
+      \strng{editorbibnamehash}{c0f306d0cbd7c90b950362848ef28b56}
+      \strng{editornamehash}{c0f306d0cbd7c90b950362848ef28b56}
+      \strng{editorfullhash}{c0f306d0cbd7c90b950362848ef28b56}
+      \strng{editorfullhashraw}{c0f306d0cbd7c90b950362848ef28b56}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booksubtitle}{States, Borders, and the Other Side of Globalization}
+      \field{booktitle}{Illicit Flows and Criminal Things}
+      \field{langid}{english}
+      \field{subtitle}{The Making of Illicitness}
+      \field{title}{Introduction}
+      \field{year}{2005}
+      \field{dateera}{ce}
+      \field{pages}{1\bibrangedash 37}
+      \range{pages}{37}
+    \endentry
+    \entry{hull2012}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=372820af3993bcbb29a34508e3541f65}{%
+           family={Hull},
+           familyi={H\bibinitperiod},
+           given={Matthew\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{372820af3993bcbb29a34508e3541f65}
+      \strng{fullhash}{372820af3993bcbb29a34508e3541f65}
+      \strng{fullhashraw}{372820af3993bcbb29a34508e3541f65}
+      \strng{bibnamehash}{372820af3993bcbb29a34508e3541f65}
+      \strng{authorbibnamehash}{372820af3993bcbb29a34508e3541f65}
+      \strng{authornamehash}{372820af3993bcbb29a34508e3541f65}
+      \strng{authorfullhash}{372820af3993bcbb29a34508e3541f65}
+      \strng{authorfullhashraw}{372820af3993bcbb29a34508e3541f65}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Anthropology}
+      \field{langid}{english}
+      \field{title}{Documents and Bureaucracy}
+      \field{volume}{41}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \true{nocite}
+      \field{pages}{251\bibrangedash 267}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1146/annurev.anthro.012809.104953
+      \endverb
+    \endentry
     \entry{ibanezVanUhm2023}{article}{}{}
       \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=3415be4ad9bd275880fdde65b12818e5}{%
+        {{hash=3415be4ad9bd275880fdde65b12818e5}{%
            family={Ibáñez\bibnamedelima Alonso},
            familyi={I\bibinitperiod\bibinitdelim A\bibinitperiod},
            given={Aitor},
-           giveni={A\bibinitperiod},
-           givenun=0}}%
-        {{un=1,uniquepart=given,hash=b9bd27915fe79fea5256b0fc53a2ecd5}{%
+           giveni={A\bibinitperiod}}}%
+        {{hash=b9bd27915fe79fea5256b0fc53a2ecd5}{%
            family={Uhm},
            familyi={U\bibinitperiod},
            given={Daan\bibnamedelima P.},
            giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
-           givenun=1,
            prefix={van},
-           prefixi={v\bibinitperiod},
-           prefixun=0}}%
+           prefixi={v\bibinitperiod}}}%
       }
       \strng{namehash}{f3c22a958ba53bcc61b19686934e9ff3}
       \strng{fullhash}{f3c22a958ba53bcc61b19686934e9ff3}
@@ -70,14 +165,110 @@
       \verb https://reic.criminologia.net/index.php/journal/article/view/837
       \endverb
     \endentry
+    \entry{knapp2006}{proceedings}{}{}
+      \name{editor}{3}{}{%
+        {{hash=fedaef1594cab3ad9ffd9ef9e5d38283}{%
+           family={Knapp},
+           familyi={K\bibinitperiod},
+           given={Amélie},
+           giveni={A\bibinitperiod}}}%
+        {{hash=90fb00354962b90fc1a7c2245e72b938}{%
+           family={Kitschke},
+           familyi={K\bibinitperiod},
+           given={Claudia},
+           giveni={C\bibinitperiod}}}%
+        {{hash=8dbbbabdd913375401fe3f2b3dfc4532}{%
+           family={Meibom},
+           familyi={M\bibinitperiod},
+           given={Stephanie},
+           giveni={S\bibinitperiod},
+           prefix={von},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Brussels}%
+      }
+      \list{organization}{1}{%
+        {TRAFFIC Europe}%
+      }
+      \strng{namehash}{5b73531a0a19d77355f0dc4471933db9}
+      \strng{fullhash}{afa88d40b1d265680a96261271ff24cb}
+      \strng{fullhashraw}{afa88d40b1d265680a96261271ff24cb}
+      \strng{bibnamehash}{afa88d40b1d265680a96261271ff24cb}
+      \strng{editorbibnamehash}{afa88d40b1d265680a96261271ff24cb}
+      \strng{editornamehash}{5b73531a0a19d77355f0dc4471933db9}
+      \strng{editorfullhash}{afa88d40b1d265680a96261271ff24cb}
+      \strng{editorfullhashraw}{afa88d40b1d265680a96261271ff24cb}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{eventday}{27}
+      \field{eventendday}{29}
+      \field{eventendmonth}{6}
+      \field{eventendyear}{2006}
+      \field{eventmonth}{6}
+      \field{eventyear}{2006}
+      \field{langid}{english}
+      \field{note}{Prepared by TRAFFIC Europe for the European Commission}
+      \field{title}{Proceedings of the International Sturgeon Enforcement Workshop to Combat Illegal Trade in Caviar}
+      \field{venue}{Brussels}
+      \field{year}{2006}
+      \field{dateera}{ce}
+      \field{eventenddateera}{ce}
+      \field{eventdateera}{ce}
+      \verb{urlraw}
+      \verb https://fishreg.jrc.ec.europa.eu/static/documents/stursnip/Sturgeon_Workshop_EC_2006_Minutes.pdf
+      \endverb
+      \verb{url}
+      \verb https://fishreg.jrc.ec.europa.eu/static/documents/stursnip/Sturgeon_Workshop_EC_2006_Minutes.pdf
+      \endverb
+    \endentry
+    \entry{marcus1995}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=985db543666742b021a1c2cf187caccc}{%
+           family={Marcus},
+           familyi={M\bibinitperiod},
+           given={George\bibnamedelima E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{985db543666742b021a1c2cf187caccc}
+      \strng{fullhash}{985db543666742b021a1c2cf187caccc}
+      \strng{fullhashraw}{985db543666742b021a1c2cf187caccc}
+      \strng{bibnamehash}{985db543666742b021a1c2cf187caccc}
+      \strng{authorbibnamehash}{985db543666742b021a1c2cf187caccc}
+      \strng{authornamehash}{985db543666742b021a1c2cf187caccc}
+      \strng{authorfullhash}{985db543666742b021a1c2cf187caccc}
+      \strng{authorfullhashraw}{985db543666742b021a1c2cf187caccc}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Anthropology}
+      \field{langid}{english}
+      \field{subtitle}{The Emergence of Multi-Sited Ethnography}
+      \field{title}{Ethnography in/of the World System}
+      \field{volume}{24}
+      \field{year}{1995}
+      \field{dateera}{ce}
+      \true{nocite}
+      \field{pages}{95\bibrangedash 117}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1146/annurev.an.24.100195.000523
+      \endverb
+    \endentry
     \entry{pinheiro2018}{article}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=0c5f45d8e09f75c5a56bb9b39bbb0930}{%
+        {{hash=0c5f45d8e09f75c5a56bb9b39bbb0930}{%
            family={Pinheiro-Machado},
            familyi={P\bibinithyphendelim M\bibinitperiod},
            given={Rosana},
-           giveni={R\bibinitperiod},
-           givenun=0}}%
+           giveni={R\bibinitperiod}}}%
       }
       \strng{namehash}{0c5f45d8e09f75c5a56bb9b39bbb0930}
       \strng{fullhash}{0c5f45d8e09f75c5a56bb9b39bbb0930}
@@ -113,29 +304,67 @@
       \verb https://onlinelibrary.wiley.com/doi/abs/10.1111/glob.12187
       \endverb
     \endentry
+    \entry{potterPotter2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=772c7bae85aa45483752eb8c0350d8ee}{%
+           family={Potter},
+           familyi={P\bibinitperiod},
+           given={Lisa},
+           giveni={L\bibinitperiod}}}%
+        {{hash=20b21d8572b9d89086aa9464a8ee759a}{%
+           family={Potter},
+           familyi={P\bibinitperiod},
+           given={Gary\bibnamedelima R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{0a76e11a4c86d703d514800c8ae99f2c}
+      \strng{fullhash}{0a76e11a4c86d703d514800c8ae99f2c}
+      \strng{fullhashraw}{0a76e11a4c86d703d514800c8ae99f2c}
+      \strng{bibnamehash}{0a76e11a4c86d703d514800c8ae99f2c}
+      \strng{authorbibnamehash}{0a76e11a4c86d703d514800c8ae99f2c}
+      \strng{authornamehash}{0a76e11a4c86d703d514800c8ae99f2c}
+      \strng{authorfullhash}{0a76e11a4c86d703d514800c8ae99f2c}
+      \strng{authorfullhashraw}{0a76e11a4c86d703d514800c8ae99f2c}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Organizational Ethnography}
+      \field{langid}{english}
+      \field{number}{1}
+      \field{subtitle}{Researching Both Sides of Illegal Markets}
+      \field{title}{{\enquote{Snitches Get Stitches}}}
+      \field{volume}{10}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \true{nocite}
+      \field{pages}{7\bibrangedash 20}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1108/JOE-01-2020-0003
+      \endverb
+    \endentry
     \entry{siegelSpapensVanUhm2020}{article}{}{}
       \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=9c43f27d64155fed4474a5b07e416d6b}{%
+        {{hash=9c43f27d64155fed4474a5b07e416d6b}{%
            family={Siegel},
            familyi={S\bibinitperiod},
            given={Dina},
-           giveni={D\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=eb0b82fead26518c61fc5efa0a3b30c3}{%
+           giveni={D\bibinitperiod}}}%
+        {{hash=eb0b82fead26518c61fc5efa0a3b30c3}{%
            family={Spapens},
            familyi={S\bibinitperiod},
            given={Toine},
-           giveni={T\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=d8f395ecb95a4e9a764f4a0849c44c58}{%
+           giveni={T\bibinitperiod}}}%
+        {{hash=d8f395ecb95a4e9a764f4a0849c44c58}{%
            family={Uhm},
            familyi={U\bibinitperiod},
            given={Daan},
            giveni={D\bibinitperiod},
-           givenun=0,
            prefix={van},
-           prefixi={v\bibinitperiod},
-           prefixun=0}}%
+           prefixi={v\bibinitperiod}}}%
       }
       \strng{namehash}{df65c4eadadaa4d0ee7587be4f0cd19a}
       \strng{fullhash}{540526d90338cd2e75ebed1532d68d47}
@@ -173,21 +402,18 @@
     \endentry
     \entry{vanuhmSiegel2016}{article}{}{}
       \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=d8f395ecb95a4e9a764f4a0849c44c58}{%
+        {{hash=d8f395ecb95a4e9a764f4a0849c44c58}{%
            family={Uhm},
            familyi={U\bibinitperiod},
            given={Daan},
            giveni={D\bibinitperiod},
-           givenun=1,
            prefix={van},
-           prefixi={v\bibinitperiod},
-           prefixun=0}}%
-        {{un=0,uniquepart=base,hash=9c43f27d64155fed4474a5b07e416d6b}{%
+           prefixi={v\bibinitperiod}}}%
+        {{hash=9c43f27d64155fed4474a5b07e416d6b}{%
            family={Siegel},
            familyi={S\bibinitperiod},
            given={Dina},
-           giveni={D\bibinitperiod},
-           givenun=0}}%
+           giveni={D\bibinitperiod}}}%
       }
       \strng{namehash}{c3db0ffb6d96e4ea2bcf04d0a588e20f}
       \strng{fullhash}{c3db0ffb6d96e4ea2bcf04d0a588e20f}
@@ -197,8 +423,8 @@
       \strng{authornamehash}{c3db0ffb6d96e4ea2bcf04d0a588e20f}
       \strng{authorfullhash}{c3db0ffb6d96e4ea2bcf04d0a588e20f}
       \strng{authorfullhashraw}{c3db0ffb6d96e4ea2bcf04d0a588e20f}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
@@ -224,15 +450,13 @@
     \endentry
     \entry{vanuhm2016book}{book}{}{}
       \name{author}{1}{}{%
-        {{un=1,uniquepart=given,hash=b9bd27915fe79fea5256b0fc53a2ecd5}{%
+        {{hash=b9bd27915fe79fea5256b0fc53a2ecd5}{%
            family={Uhm},
            familyi={U\bibinitperiod},
            given={Daan\bibnamedelima P.},
            giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
-           givenun=1,
            prefix={van},
-           prefixi={v\bibinitperiod},
-           prefixun=0}}%
+           prefixi={v\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Cham}%
@@ -248,8 +472,8 @@
       \strng{authornamehash}{b9bd27915fe79fea5256b0fc53a2ecd5}
       \strng{authorfullhash}{b9bd27915fe79fea5256b0fc53a2ecd5}
       \strng{authorfullhashraw}{b9bd27915fe79fea5256b0fc53a2ecd5}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
@@ -261,7 +485,6 @@
       \field{title}{The Illegal Wildlife Trade}
       \field{year}{2016}
       \field{dateera}{ce}
-      \true{nocite}
       \verb{doi}
       \verb 10.1007/978-3-319-42129-2
       \endverb
