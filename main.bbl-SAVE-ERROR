@@ -260,6 +260,71 @@
       \verb 10.1146/annurev.an.24.100195.000523
       \endverb
     \endentry
+    \entry{nellemann2014}{book}{}{}
+      \name{editor}{5}{}{%
+        {{hash=b9fedfe1a4a32fdec10235784aed9617}{%
+           family={Nellemann},
+           familyi={N\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=3aa6894b52dc3eaa087edf0af103bff8}{%
+           family={Henriksen},
+           familyi={H\bibinitperiod},
+           given={Rune},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a08fa05937d18986b539b6bda0a1548b}{%
+           family={Raxter},
+           familyi={R\bibinitperiod},
+           given={Patricia},
+           giveni={P\bibinitperiod}}}%
+        {{hash=00e5e06736b1de727490d51f8f14c2e1}{%
+           family={Ash},
+           familyi={A\bibinitperiod},
+           given={Neville},
+           giveni={N\bibinitperiod}}}%
+        {{hash=9219adcf779e3c445176aba87057b066}{%
+           family={Mrema},
+           familyi={M\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{location}{2}{%
+        {Nairobi}%
+        {Arendal}%
+      }
+      \list{publisher}{2}{%
+        {United Nations Environment Programme}%
+        {GRID-Arendal}%
+      }
+      \strng{namehash}{4d984eb1c0f001b3c83b83d7a23207a4}
+      \strng{fullhash}{19d4f6638ebb893805f6c9f6cf13c5f1}
+      \strng{fullhashraw}{19d4f6638ebb893805f6c9f6cf13c5f1}
+      \strng{bibnamehash}{19d4f6638ebb893805f6c9f6cf13c5f1}
+      \strng{editorbibnamehash}{19d4f6638ebb893805f6c9f6cf13c5f1}
+      \strng{editornamehash}{4d984eb1c0f001b3c83b83d7a23207a4}
+      \strng{editorfullhash}{19d4f6638ebb893805f6c9f6cf13c5f1}
+      \strng{editorfullhashraw}{19d4f6638ebb893805f6c9f6cf13c5f1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-82-7701-132-5}
+      \field{subtitle}{A UNEP Rapid Response Assessment}
+      \field{title}{The Environmental Crime Crisis. Threats to Sustainable Development from Illegal Exploitation and Trade in Wildlife and Forest Resources}
+      \field{urlday}{30}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2014}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb http://hdl.handle.net/20.500.11822/9120
+      \endverb
+      \verb{url}
+      \verb http://hdl.handle.net/20.500.11822/9120
+      \endverb
+    \endentry
     \entry{pinheiro2018}{article}{}{}
       \name{author}{1}{}{%
         {{hash=0c5f45d8e09f75c5a56bb9b39bbb0930}{%
